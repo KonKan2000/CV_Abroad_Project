@@ -34,7 +34,7 @@
         }
 
         .header {
-            border-bottom: 2px solid #1e3a8a;
+            border-bottom: 2px solid #c99b55;
             padding-bottom: 6px;
             margin-bottom: 8px;
         }
@@ -99,14 +99,14 @@
         h1 {
             margin: 0;
             font-size: 26px;
-            color: #0b295f;
+            color: #123b45;
             letter-spacing: 0.2px;
         }
 
         .role {
             margin: 2px 0 4px;
             font-size: 14px;
-            color: #1e3a8a;
+            color: #175362;
             font-weight: 700;
         }
 
@@ -135,7 +135,7 @@
             font-size: 13px;
             text-transform: uppercase;
             letter-spacing: 0.6px;
-            color: #0b295f;
+            color: #123b45;
             border-bottom: 1px solid #cbd5e1;
             padding-bottom: 2px;
         }
@@ -149,6 +149,32 @@
             margin-bottom: 5px;
         }
 
+        .current-experience {
+            padding: 6px;
+            border-left: 3px solid #c99b55;
+            background: #f7faf8;
+        }
+
+        .current-experience li {
+            margin-bottom: 2px;
+        }
+
+        .current-experience {
+            padding: 6px;
+            border-left: 3px solid #c99b55;
+            background: #f7faf8;
+        }
+
+        .current-experience li {
+            margin-bottom: 2px;
+        }
+
+        .current-experience + .job {
+            padding: 6px;
+            border-left: 3px solid #175362;
+            background: #f7faf8;
+        }
+
         .job-head {
             display: flex;
             justify-content: space-between;
@@ -160,7 +186,7 @@
 
         .job-company {
             font-size: 11px;
-            color: #1d4c8f;
+            color: #175362;
             font-weight: 600;
             margin: 1px 0 2px;
         }
@@ -239,6 +265,11 @@
         }
 
         @media print {
+            @page {
+                size: A4;
+                margin: 8mm;
+            }
+
             body {
                 background: #fff;
             }
@@ -259,9 +290,9 @@
             <div class="header-top">
                 <div>
                     <h1>Konstantinos Kanellopoulos</h1>
-                    <p class="role">Front Desk Agent | Hospitality Operations</p>
+                    <p class="role">Hospitality Operations | Front Office Management</p>
                     <p class="contact">
-                        <span>Patras, Greece</span>
+                        <span>Paros, Greece</span>
                         <span>+30 698 415 6574</span>
                         <span>kanell.con00@gmail.com</span>
                         <span>Greek (Native), English (C1)</span>
@@ -284,7 +315,7 @@
         <section class="section">
             <h2>Professional Summary</h2>
             <p class="summary">
-                Adaptable and tech-savvy Hospitality Professional with extensive experience in Front Desk operations and guest coordination across high-pressure seasonal environments in Greece and Bulgaria. Proficient in HotelBrain PMS and complex booking workflows, I combine a Computer Science background with a guest-centric approach. Proven track record in streamlining check-in/out processes and delivering high-quality service recovery, ensuring seamless operations in boutique hotels and luxury apartment complexes.
+                Hospitality operations professional promoted from front desk agent to General Manager of a boutique hotel in 2026. Combines hands-on guest service with hotel coordination, team support, PMS and spreadsheet records, payment administration, and process improvement.
             </p>
         </section>
 
@@ -292,6 +323,31 @@
             <section>
                 <section class="section">
                     <h2>Experience</h2>
+
+                    <article class="job current-experience">
+                        <div class="job-head">
+                            <span>General Manager — Boutique Hotel</span>
+                            <span>13 Aug 2026 – Present</span>
+                        </div>
+                        <p class="job-company">Hotel Kontes Comfort, Paros, Greece | Approx. 19 rooms / 50 beds</p>
+                        <ul>
+                            <li>Oversaw day-to-day operations at an approximately 19-room, 50-bed boutique hotel during a mid-season transition; coordinated three team members, reception, housekeeping, room readiness, maintenance, the separate reservations team, and breakfast partner.</li>
+                            <li>Managed guest communication, check-in/out, complaints, room moves, and service recovery, including an overbooking resolved through alternative accommodation; independently coordinated daily priorities for approximately two weeks.</li>
+                            <li>Introduced shift checklists and issue tracking; used Hotelizer, WebHotelier, Excel, Google Sheets, and Nexi/POS for operational records, charges, payments, and reconciliation. Suggested process improvements without technical configuration or integrations.</li>
+                        </ul>
+                    </article>
+
+                    <article class="job">
+                        <div class="job-head">
+                            <span>Front Desk Agent</span>
+                            <span>22 May – 12 Aug 2026</span>
+                        </div>
+                        <p class="job-company">Hotel Kontes Comfort &amp; Paridina Elegant Living, Paros, Greece</p>
+                        <ul>
+                            <li>Covered afternoon reception at both properties, handling check-in/out, reservations, room assignments, keys, payments, luggage storage, and guest messages.</li>
+                            <li>Coordinated room readiness and room changes with housekeeping and reservations; handled guest requests and maintained system and spreadsheet records.</li>
+                        </ul>
+                    </article>
 
                     <article class="job">
                         <div class="job-head">
@@ -356,14 +412,15 @@
                 <section class="section">
                     <h2>Core Skills</h2>
                     <div class="tags">
-                        <span class="tag">Front Desk Operations</span>
-                        <span class="tag">Check-in/Check-out</span>
-                        <span class="tag">HotelBrain PMS</span>
-                        <span class="tag">Booking Workflows</span>
-                        <span class="tag">Service Recovery</span>
-                        <span class="tag">Guest Coordination</span>
-                        <span class="tag">Multitasking</span>
-                        <span class="tag">Cross-team Coordination</span>
+                        <span class="tag">Front Office &amp; Boutique Hotel Operations</span>
+                        <span class="tag">Hotelizer &amp; WebHotelier (operational use)</span>
+                        <span class="tag">HotelBrain PMS (previous roles)</span>
+                        <span class="tag">Excel &amp; Google Sheets</span>
+                        <span class="tag">Guest Service &amp; Recovery</span>
+                        <span class="tag">Team &amp; Housekeeping Coordination</span>
+                        <span class="tag">Room Readiness &amp; Reservations</span>
+                        <span class="tag">Nexi/POS &amp; Payment Reconciliation</span>
+                        <span class="tag">Operational Documentation &amp; Process Improvement</span>
                     </div>
                 </section>
 

@@ -1,8 +1,8 @@
 :root {
     --ink: #1f2937;
     --ink-soft: #4b5563;
-    --sea: #0c4a6e;
-    --sand: #e7c37f;
+    --sea: #123b45;
+    --sand: #c99b55;
     --foam: #f8fbfd;
     --card: #ffffff;
     --line: #d6dee6;
@@ -37,7 +37,7 @@ body {
     gap: 22px;
     padding: 28px;
     border-radius: var(--radius);
-    background: linear-gradient(135deg, #0c4a6e 0%, #0b5f7f 55%, #2b7d8b 100%);
+    background: linear-gradient(125deg, #123b45 0%, #175362 56%, #477a76 100%);
     color: #fff;
     box-shadow: var(--shadow);
 }
@@ -197,6 +197,41 @@ h4 {
     border-top: 1px dashed var(--line);
 }
 
+.featured-experience {
+    border-top: 4px solid var(--sand);
+}
+
+.leadership-job {
+    padding: 16px 0;
+}
+
+.leadership-job + .leadership-job {
+    margin-top: 4px;
+    border-top: 1px solid var(--line);
+}
+
+.leadership-job .job-head h3 {
+    color: var(--sea);
+}
+
+.leadership-job li {
+    margin-bottom: 5px;
+}
+
+.org {
+    color: #175362;
+}
+
+@media (min-width: 861px) {
+    .featured-experience {
+        padding: 28px 34px;
+    }
+
+    .leadership-job ul {
+        max-width: 930px;
+    }
+}
+
 .job:first-of-type {
     border-top: 0;
     padding-top: 0;
@@ -217,7 +252,7 @@ h4 {
 
 .org {
     margin: 3px 0 8px;
-    color: #0b617b;
+    color: #175362;
     font-weight: 600;
 }
 

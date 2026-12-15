@@ -1,17 +1,42 @@
 CV DATA
 
 Candidate: Konstantinos Kanellopoulos
-Role Focus: Front Desk Agent / Hospitality Operations
-Location: Patras, Greece
+Role Focus: Hospitality Operations / Front Office Management
+Location: Paros, Greece
 Phone: +30 698 415 6574
 Email: kanell.con00@gmail.com
-Date of Birth: 03/05/2000
 Languages: Greek (Native), English (C1)
 
 PROFESSIONAL SUMMARY
-Adaptable and guest-oriented hospitality professional with practical experience in front desk operations, apartment check-in/check-out coordination, and cross-functional hotel support in Greece and Bulgaria. Skilled with HotelBrain PMS, booking flows, guest communication, and service recovery in fast-paced environments.
+Hospitality operations professional who progressed from front desk agent to General Manager of a boutique hotel during the 2026 season. Combines hands-on front-office and guest-service experience with day-to-day hotel coordination, team support, PMS and spreadsheet-based records, payment administration, and practical process improvement. Brings strong computer literacy and analytical thinking to room readiness, service recovery, and clear operational handovers.
 
-HOSPITALITY EXPERIENCE (PRIMARY)
+2026 HOSPITALITY EXPERIENCE
+
+General Manager — Boutique Hotel | Hotel Kontes Comfort, Paros, Greece
+13 August 2026 – Present
+- Stepped into hotel management during an unexpected mid-season transition, overseeing day-to-day operations at a property of approximately 19 rooms and 50 beds.
+- Coordinated three team members and daily priorities across reception, housekeeping, room readiness, maintenance follow-up, the separate reservations team, and the breakfast partner.
+- For approximately two weeks, independently coordinated daily operations, staff priorities, guest concerns, and continuity across functions.
+- Managed check-ins, check-outs, guest messages, complaints, room moves, and service recovery; resolved an overbooking by arranging alternative accommodation with nearby properties.
+- Created reusable task lists, shift checklists, and issue follow-up records; consolidated supplier, maintenance, and reception information and organized storage and reception archives.
+- Processed room and service charges, local taxes, cash and card payments; checked balances and reconciled cash, Nexi/POS, PMS, and spreadsheet records. Used Hotelizer, WebHotelier, Excel, and Google Sheets for daily follow-up, and suggested workflow improvements without performing technical system setup or integrations.
+- Prioritized housekeeping and maintenance needs, checked room readiness, and coordinated suppliers and technicians on repairs and operational disruptions.
+
+Front Desk Agent | Hotel Kontes Comfort & Paridina Elegant Living, Paros, Greece
+22 May – 12 August 2026
+- Covered afternoon front-desk operations for both properties, handling arrivals, departures, reservations, room assignments, keys, payments, guest messages, and luggage storage.
+- Coordinated with housekeeping on room readiness, arrivals, departures, and room changes; monitored assignments and open reservation issues with the reservations team.
+- Responded to guest requests and complaints and shared practical information on transfers, excursions, cruises, restaurants, and local activities.
+- Maintained operational records in hotel systems and spreadsheets and supported colleagues across both properties when needed.
+
+SHORT ALTERNATIVE — COMPLETE 2026 PERIOD
+- Progressed from Front Desk Agent at Hotel Kontes Comfort and Paridina Elegant Living to General Manager of Hotel Kontes Comfort during the 2026 season.
+- As Front Desk Agent, covered afternoon reception at both properties, handling arrivals, departures, reservations, payments, guest communication, and room-readiness coordination.
+- As General Manager of Hotel Kontes Comfort only, coordinated three team members and daily hotel operations, including reception, housekeeping, maintenance follow-up, reservations coordination, and the breakfast partner.
+- Managed guest concerns and service recovery, organized shift checklists and operational information, and coordinated room readiness and maintenance follow-up.
+- Used Hotelizer, WebHotelier, spreadsheets, and Nexi/POS for operational records and payment reconciliation; proposed workflow improvements without carrying out technical system configuration or integrations.
+
+EARLIER HOSPITALITY EXPERIENCE
 
 1) Ski Technician - Tsakiris Ski Rentals (Bansko, Bulgaria)
 Duration: 2024 - 2025
@@ -68,14 +93,16 @@ CERTIFICATIONS
 - Python Programming Language (ANKA)
 - UNICERT Windows Office Suite
 
-KEY TOURISM SKILLS
-- Front Desk Operations
-- Check-in/Check-out Procedures
-- Service Recovery
-- Booking and Reservation Handling
-- HotelBrain PMS
-- Cross-department Coordination
-- Multitasking Under Pressure
+CORE HOSPITALITY SKILLS
+- Front Office and Boutique Hotel Operations
+- Guest Service and Service Recovery
+- Team and Housekeeping Coordination
+- Room Readiness and Reservations Coordination
+- Hotelizer and WebHotelier (operational use)
+- HotelBrain PMS (previous roles)
+- Excel and Google Sheets
+- Nexi/POS and Payment Reconciliation
+- Operational Documentation and Process Improvement
 
 LICENSES
 - Car (Category B)

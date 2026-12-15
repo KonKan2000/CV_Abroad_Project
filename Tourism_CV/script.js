@@ -25,8 +25,8 @@
             return saved;
         }
 
-        // Default to Greek as requested.
-        return "el";
+        // Default to English for international applications.
+        return "en";
     }
 
     const initialLang = getInitialLanguage();
